@@ -1,0 +1,102 @@
+[
+  {
+    "player_image": "https://i.ibb.co.com/BVdRDzQt/1696748634550-Shakib-Al-Hasan.jpg",
+    "player_name": "Shakib Al Hasan",
+    "player_country": "Bangladesh",
+    "playing_role": "All-rounder",
+    "rating": "Category A / Direct Signing",
+    "bating_style": "Left-handed",
+    "bowling_style": "Slow left-arm orthodox",
+    "price": "520,000 USD"
+  },
+  {
+    "player_image": "https://i.ibb.co.com/gXC7VL1/2113379-20250110200213.webp",
+    "player_name": "Tamim Iqbal",
+    "player_country": "Bangladesh",
+    "playing_role": "Batsman",
+    "rating": "Category A / Retained Player",
+    "bating_style": "Left-handed",
+    "bowling_style": "Right-arm off break",
+    "price": "490,000 USD"
+  },
+  {
+    "player_image": "https://i.ibb.co.com/mrHQn5S1/images.jpg",
+    "player_name": "Mustafizur Rahman",
+    "player_country": "Bangladesh",
+    "playing_role": "Bowler",
+    "rating": "Category A / Direct Signing",
+    "bating_style": "Left-handed",
+    "bowling_style": "Left-arm medium",
+    "price": "410,000 USD"
+  },
+  {
+    "player_image": "https://i.ibb.co.com/cXbJ582q/3693.webp",
+    "player_name": "Mushfiqur Rahim",
+    "player_country": "Bangladesh",
+    "playing_role": "Wicketkeeper-batsman",
+    "rating": "Direct Signing",
+    "bating_style": "Right-handed",
+    "bowling_style": "Did not bowl",
+    "price": "475,000 USD"
+  },
+  {
+    "player_image": "https://i.ibb.co.com/n8PzFKj2/Sunil-Narine.jpg",
+    "player_name": "Sunil Narine",
+    "player_country": "West Indies",
+    "playing_role": "All-rounder",
+    "rating": "Direct Signing",
+    "bating_style": "Left-handed",
+    "bowling_style": "Right-arm off break",
+    "price": "400,000 USD"
+  },
+  {
+    "player_image": "https://i.ibb.co.com/ks8qpdM0/images-1.jpg",
+    "player_name": "Moeen Ali",
+    "player_country": "England",
+    "playing_role": "All-rounder",
+    "rating": "Direct Signing",
+    "bating_style": "Left-handed",
+    "bowling_style": "Right-arm off break",
+    "price": "450,000 USD"
+  },
+  {
+    "player_image": "https://i.ibb.co.com/LdcCp3sj/images-2.jpg",
+    "player_name": "Mehidy Hasan Miraz",
+    "player_country": "Bangladesh",
+    "playing_role": "All-rounder",
+    "rating": "Category A / Direct Signing",
+    "bating_style": "Right-handed",
+    "bowling_style": "Right-arm off break",
+    "price": "520,000 USD"
+  },
+  {
+    "player_image": "https://i.ibb.co.com/G3bp6zmx/taskin-ahmed.webp",
+    "player_name": "Taskin Ahmed",
+    "player_country": "Bangladesh",
+    "playing_role": "Bowler",
+    "rating": "Category A",
+    "bating_style": "Left-handed",
+    "bowling_style": "Right-arm fast",
+    "price": "500,000 USD"
+  },
+  {
+    "player_image": "https://i.ibb.co.com/9kMKdz5y/images-3.jpg",
+    "player_name": "Mahmudullah",
+    "player_country": "Bangladesh",
+    "playing_role": "All-rounder",
+    "rating": "Category A / Retained Player",
+    "bating_style": "Right-handed",
+    "bowling_style": "Right-arm off break",
+    "price": "510,000 USD"
+  },
+  {
+    "player_image": "https://i.ibb.co.com/gZ8BXPYB/e-TUAuu-Oj-E6-CNJAJp-GJVFTANu-WYbtku2f7-Iuht-Cnr.jpg",
+    "player_name": "Towhid Hridoy",
+    "player_country": "Bangladesh",
+    "playing_role": "Batsman",
+    "rating": "Category A / Direct Signing",
+    "bating_style": "Right-handed",
+    "bowling_style": "Right-arm off break",
+    "price": "430,000 USD"
+  }
+]
