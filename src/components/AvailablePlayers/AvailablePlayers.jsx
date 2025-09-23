@@ -2,7 +2,7 @@ import React, { use } from 'react';
 import PlayerCard from '../PlayerCard/PlayerCard';
 
 // ✅ এখানে function বানানো হয়েছে
-const AvailablePlayers = ({ playerPromise, AvailableBalance, setAvailableBalance }) => {
+const AvailablePlayers = ({ playerPromise, AvailableBalance, setAvailableBalance,porchasedPlayers,setPorchasedPlayers }) => {
   const playerData = use(playerPromise);   // function এর ভিতরে আছে
   console.log(playerData);
 
@@ -12,6 +12,8 @@ const AvailablePlayers = ({ playerPromise, AvailableBalance, setAvailableBalance
         playerData.map(player => (
           <PlayerCard
             key={player.id}
+            porchasedPlayers={porchasedPlayers}
+            setPorchasedPlayers={setPorchasedPlayers}
             AvailableBalance={AvailableBalance}
             setAvailableBalance={setAvailableBalance}
             player={player}

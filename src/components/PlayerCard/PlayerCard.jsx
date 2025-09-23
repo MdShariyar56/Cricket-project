@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import iconImg from '../../assets/user-1.png';
 import flagImg from '../../assets/Vector.png';
 
-const PlayerCard = ({ player, setAvailableBalance, AvailableBalance }) => {
+const PlayerCard = ({ player, setAvailableBalance, AvailableBalance ,porchasedPlayers, setPorchasedPlayers }) => {
   const [isSelected, setIsSelected] = useState(false);
   
   const handleSelected = (playerData) => {
@@ -14,6 +14,7 @@ const PlayerCard = ({ player, setAvailableBalance, AvailableBalance }) => {
     setIsSelected(true);
    
     setAvailableBalance(AvailableBalance - price);
+    setPorchasedPlayers([... porchasedPlayers,playerData])
   };
 
   return (
