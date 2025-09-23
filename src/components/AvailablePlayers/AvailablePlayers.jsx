@@ -1,9 +1,9 @@
 import React, { use } from 'react';
 import PlayerCard from '../PlayerCard/PlayerCard';
 
-// ✅ এখানে function বানানো হয়েছে
+
 const AvailablePlayers = ({ playerPromise, AvailableBalance, setAvailableBalance,porchasedPlayers,setPorchasedPlayers }) => {
-  const playerData = use(playerPromise);   // function এর ভিতরে আছে
+  const playerData = use(playerPromise);   
   console.log(playerData);
 
   return (

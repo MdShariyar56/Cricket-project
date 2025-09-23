@@ -1,6 +1,8 @@
 import React, { useState } from 'react';
 import iconImg from '../../assets/user-1.png';
 import flagImg from '../../assets/Vector.png';
+import { toast } from 'react-toastify';
+import "react-toastify/dist/ReactToastify.css";
 
 const PlayerCard = ({ player, setAvailableBalance, AvailableBalance ,porchasedPlayers, setPorchasedPlayers }) => {
   const [isSelected, setIsSelected] = useState(false);
@@ -8,7 +10,12 @@ const PlayerCard = ({ player, setAvailableBalance, AvailableBalance ,porchasedPl
   const handleSelected = (playerData) => {
      const price = parseInt(playerData.price.replace("USD", "").replace(",", "").trim());
     if(AvailableBalance<price){
-        alert("Not enough coins")
+       alert("Not enough coins!")
+       //toast("Not enough coins!");
+        return
+    }
+    if(porchasedPlayers.length===6){
+        alert("6 Players Already Selected")
         return
     }
     setIsSelected(true);

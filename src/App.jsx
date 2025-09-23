@@ -1,5 +1,6 @@
 import React, { Suspense, useState } from 'react'
 import './App.css'
+ import { ToastContainer } from 'react-toastify';
 import AvailablePlayers from './components/AvailablePlayers/AvailablePlayers'
 import SelectedPlayers from './components/SelectedPlayers/SelectedPlayers'
 import Navbar from './components/Navbar/Navbar'
@@ -12,7 +13,7 @@ const fetchPlayer = async () =>{
   const playerPromise = fetchPlayer()
   function App() {
     const [toggle, setToggle] = useState(true)
-    const [AvailableBalance,setAvailableBalance] = useState(6000000)
+    const [AvailableBalance,setAvailableBalance] = useState(10000000)
     const [porchasedPlayers, setPorchasedPlayers] = useState([])
     
     const removePlayer = (p) =>{
@@ -44,7 +45,7 @@ const fetchPlayer = async () =>{
  
 
 {/*  */}
- 
+       <ToastContainer />
       </>
     )
   }
