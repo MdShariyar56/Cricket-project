@@ -1,8 +1,7 @@
 import React, { useState } from 'react';
 import iconImg from '../../assets/user-1.png';
 import flagImg from '../../assets/Vector.png';
-import { toast } from 'react-toastify';
-import "react-toastify/dist/ReactToastify.css";
+import toast from 'react-hot-toast';  
 
 const PlayerCard = ({ player, setAvailableBalance, AvailableBalance ,porchasedPlayers, setPorchasedPlayers }) => {
   const [isSelected, setIsSelected] = useState(false);
@@ -10,18 +9,33 @@ const PlayerCard = ({ player, setAvailableBalance, AvailableBalance ,porchasedPl
   const handleSelected = (playerData) => {
      const price = parseInt(playerData.price.replace("USD", "").replace(",", "").trim());
     if(AvailableBalance<price){
-       alert("Not enough coins!")
-       //toast("Not enough coins!");
-        return
+       //alert("Not enough coins!")
+        toast.error("Not enough coins!", {
+            style: {
+            background: "#facc15",   // yellow background
+            color: "red",           // black text
+            fontWeight: "bold",
+            },
+        }); // ✅ error toast
+         return;
     }
-    if(porchasedPlayers.length===6){
-        alert("6 Players Already Selected")
-        return
-    }
+     if (porchasedPlayers.length === 6) {
+        toast("6 Players Already Selected", {
+            icon: "⚠️",                // warning icon
+            style: {
+            background: "#facc15",   // yellow background
+            color: "#000",           // black text
+            fontWeight: "bold",
+            },
+        });
+        return;
+}
+
     setIsSelected(true);
    
     setAvailableBalance(AvailableBalance - price);
     setPorchasedPlayers([... porchasedPlayers,playerData])
+   
   };
 
   return (
