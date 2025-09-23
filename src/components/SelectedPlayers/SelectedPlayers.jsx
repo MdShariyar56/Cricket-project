@@ -2,7 +2,7 @@
  
  const SelectedPlayers = () => {
     return (
-        <div>
+        <div className='max-w-[1200px] mx-auto '>
             Seleted
         </div>
     );
